@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,6 +11,11 @@
 <meta name="description" content="Contact First Priority Auto Spare Parts Trading L.L.C in Dubai for automotive spare parts, lighting, switches and electrical solutions.">
 
 <style>
+
+/* =========================
+   GLOBAL STYLES
+========================= */
+
 :root {
     --navy: #062747;
     --navy-deep: #031a31;
@@ -35,14 +41,15 @@ html {
 
 body {
     font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff;
     color: var(--ink);
-    background: var(--white);
     line-height: 1.6;
 }
 
 a {
     text-decoration: none;
 }
+
 
 /* =========================
    HEADER
@@ -62,27 +69,54 @@ a {
     min-height: 105px;
     margin: auto;
     padding: 12px 30px;
+
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 25px;
 }
 
+/* COMPANY BRAND */
+
 .company-brand {
     display: flex;
     align-items: center;
-    flex-shrink: 1;
-    min-width: 0;
+    gap: 15px;
+    text-decoration: none;
+    flex-shrink: 0;
 }
 
 .company-logo {
-    display: block;
-    width: 100%;
-    max-width: 650px;
-    height: 85px;
+    width: 90px;
+    height: 82px;
     object-fit: contain;
-    object-position: left center;
+    display: block;
 }
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 3px;
+}
+
+.brand-text h2 {
+    color: #263c55;
+    font-size: 25px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    line-height: 1.2;
+}
+
+.brand-text p {
+    color: #70a9c3;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    white-space: nowrap;
+}
+
+/* NAVIGATION */
 
 .nav-menu {
     display: flex;
@@ -108,8 +142,9 @@ a {
     padding-bottom: 5px;
 }
 
+
 /* =========================
-   CONTACT INTRO
+   CONTACT PAGE
 ========================= */
 
 .contact-page {
@@ -117,6 +152,9 @@ a {
     margin: auto;
     padding: 65px 25px;
 }
+
+
+/* INTRODUCTION */
 
 .contact-intro {
     max-width: 760px;
@@ -148,8 +186,9 @@ a {
     margin: 12px auto 0;
 }
 
+
 /* =========================
-   WHATSAPP INTRO LINK
+   WHATSAPP INTRO
 ========================= */
 
 .contact-whatsapp-intro {
@@ -178,6 +217,7 @@ a {
 .contact-whatsapp-intro:hover strong {
     color: var(--navy);
 }
+
 
 /* =========================
    CONTACT CARDS
@@ -255,6 +295,7 @@ a {
     color: var(--navy);
 }
 
+
 /* =========================
    GOOGLE MAP
 ========================= */
@@ -284,6 +325,7 @@ a {
     overflow: hidden;
     border-radius: 12px;
     border: 1px solid var(--border);
+    box-shadow: 0 5px 20px rgba(6,39,71,0.06);
 }
 
 .map-container iframe {
@@ -291,6 +333,7 @@ a {
     height: 100%;
     border: 0;
 }
+
 
 /* =========================
    FOOTER
@@ -315,6 +358,7 @@ a {
     margin-top: 5px;
 }
 
+
 /* =========================
    TABLET RESPONSIVE
 ========================= */
@@ -326,10 +370,6 @@ a {
         justify-content: center;
     }
 
-    .company-logo {
-        max-width: 550px;
-    }
-
     .nav-menu {
         gap: 22px;
     }
@@ -339,6 +379,7 @@ a {
     }
 }
 
+
 /* =========================
    MOBILE RESPONSIVE
 ========================= */
@@ -347,15 +388,27 @@ a {
 
     .header-container {
         flex-direction: column;
-        gap: 8px;
-        padding: 10px 12px;
+        gap: 10px;
+        padding: 12px 10px;
         min-height: auto;
     }
 
+    .company-brand {
+        gap: 10px;
+    }
+
     .company-logo {
-        width: 100%;
-        max-width: 100%;
-        height: 72px;
+        width: 65px;
+        height: 65px;
+    }
+
+    .brand-text h2 {
+        font-size: 19px;
+    }
+
+    .brand-text p {
+        font-size: 8px;
+        letter-spacing: 1.5px;
     }
 
     .nav-menu {
@@ -424,7 +477,11 @@ a {
     }
 }
 
+
+/* SMALL MOBILE */
+
 @media (max-width: 380px) {
+
     .contact-grid {
         grid-template-columns: 1fr;
     }
@@ -432,14 +489,19 @@ a {
     .nav-menu {
         gap: 12px;
     }
+
 }
 
 </style>
 </head>
 
+
 <body>
 
-<!-- HEADER -->
+
+<!-- =========================
+     HEADER
+========================= -->
 
 <header class="site-header">
 
@@ -449,10 +511,19 @@ a {
 
             <img
                 src="fp-logo.jpeg"
-                alt="FIRST PRIORITY AUTO SPARE PARTS TRADING L.L.C"
+                alt="FP Logo"
                 class="company-logo">
 
+            <div class="brand-text">
+
+                <h2>FIRST PRIORITY</h2>
+
+                <p>AUTO SPARE PARTS TRADING L.L.C</p>
+
+            </div>
+
         </a>
+
 
         <nav class="nav-menu">
 
@@ -473,9 +544,13 @@ a {
 </header>
 
 
-<!-- CONTACT PAGE -->
+
+<!-- =========================
+     MAIN CONTACT CONTENT
+========================= -->
 
 <main class="contact-page">
+
 
     <!-- INTRODUCTION -->
 
@@ -511,9 +586,11 @@ a {
     </section>
 
 
+
     <!-- CONTACT INFORMATION -->
 
     <section class="contact-grid">
+
 
         <!-- LOCATION -->
 
@@ -530,7 +607,7 @@ a {
             </p>
 
             <a
-                href="https://www.google.com/maps/search/?api=1&query=Shop+No+37+Bin+Thani+Building+Deira+Dubai+UAE"
+                href="https://maps.google.com/?q=25.270979,55.310738"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="contact-link">
@@ -540,6 +617,7 @@ a {
             </a>
 
         </div>
+
 
 
         <!-- EMAIL -->
@@ -563,6 +641,7 @@ a {
             </a>
 
         </div>
+
 
 
         <!-- WHATSAPP -->
@@ -590,6 +669,7 @@ a {
         </div>
 
 
+
         <!-- WECHAT -->
 
         <div class="contact-card">
@@ -603,6 +683,7 @@ a {
             </p>
 
         </div>
+
 
 
         <!-- PHONE NUMBERS -->
@@ -640,6 +721,7 @@ a {
         </div>
 
 
+
         <!-- WEBSITE -->
 
         <div class="contact-card">
@@ -664,10 +746,12 @@ a {
 
         </div>
 
+
     </section>
 
 
-    <!-- GOOGLE MAP -->
+
+    <!-- GOOGLE MAP - EXACT COORDINATES -->
 
     <section class="contact-map-section">
 
@@ -685,30 +769,35 @@ a {
         <div class="map-container">
 
             <iframe
-                src="https://maps.google.com/maps?q=Shop%20No.%2037%2C%20Bin%20Thani%20Building%2C%20Deira%2C%20Dubai%2C%20UAE&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                src="https://maps.google.com/maps?q=25.270979,55.310738&z=17&output=embed"
                 loading="lazy"
                 allowfullscreen
                 referrerpolicy="no-referrer-when-downgrade"
-                title="First Priority Auto Spare Parts Trading L.L.C Location">
+                title="First Priority Auto Spare Parts Trading LLC Exact Location">
             </iframe>
 
         </div>
 
     </section>
 
+
 </main>
 
 
-<!-- FOOTER -->
 
-<footer class="footer">
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer class="footer">q    
 
     <p>
-        © 2026 First Priority Auto Spare Parts Trading LLC.
+        © 2026 First Priority Auto Spare Parts Trading L.L.C.
         All Rights Reserved.
     </p>
 
 </footer>
+
 
 </body>
 </html>
