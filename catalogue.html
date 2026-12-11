@@ -506,7 +506,7 @@ async function loadCatalogue() {
           id,
           name,
           description,
-          part_number,
+          partNumber,
           brand,
           image_path,
           category_id
@@ -625,7 +625,7 @@ async function loadCatalogue() {
 
       /* PART NUMBER */
 
-      if (product.part_number) {
+      if (product.partNumber) {
 
         const partNumber =
           document.createElement("div");
@@ -633,7 +633,7 @@ async function loadCatalogue() {
         partNumber.className = "product-part-number";
 
         partNumber.textContent =
-          "Part Number: " + product.part_number;
+          "Part Number: " + product.partNumber;
 
         details.appendChild(partNumber);
 
